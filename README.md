@@ -14,9 +14,10 @@ A lightweight browser extension that displays your currently online Codeforces f
 
 ## Preview
 
-![Online Friends Sidebar](screenshots/extension-sidebar.png)
-
-![Extension Settings](screenshots/extension-settings.png)
+<p align="center">
+  <img src="screenshots/extension-sidebar.png" width="300" alt="Online Friends Sidebar">
+  <img src="screenshots/extension-settings.png" width="300" alt="Extension Settings">
+</p>
 
 ## Installation
 
