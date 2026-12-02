@@ -2,16 +2,6 @@
 
 A lightweight browser extension that displays your currently online Codeforces friends directly in the Codeforces sidebar.
 
-## Features
-
-- Displays your online Codeforces friends.
-- Sorts friends by rating in descending order.
-- Uses Codeforces rank colors for usernames.
-- Shows a green indicator next to each online friend.
-- Opens a friend's Codeforces profile when clicking their handle.
-- Supports unrated users.
-- Keeps your API credentials locally in your browser.
-
 ## Preview
 
 <p align="center">
@@ -63,14 +53,6 @@ This allows you to load and test extensions directly from their source code with
 4. Click **Select Folder**.
 
 The extension should now appear in your installed extensions list.
-
-### 5. Pin the extension
-
-In Brave or Chrome:
-
-1. Click the Extensions puzzle-piece icon next to the address bar.
-2. Find **CF Online Friends**.
-3. Click the pin icon to keep it visible in the browser toolbar.
 
 ## Codeforces API Setup
 
