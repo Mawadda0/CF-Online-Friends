@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CF Online Friends</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+
+<body>
+    <main class="popup">
+        <header class="popup-header">
+            <div class="logo">CF</div>
+
+            <div class="header-text">
+                <h1>Online Friends</h1>
+                <p>Extension settings</p>
+            </div>
+        </header>
+
+        <div class="divider"></div>
+
+        <form id="api-form">
+            <div class="section-heading">
+                <h2>API Credentials</h2>
+                <p>Connect your Codeforces account</p>
+            </div>
+
+            <div class="form-group">
+                <label for="api-key">API Key</label>
+
+                <input
+                    type="text"
+                    id="api-key"
+                    placeholder="Enter your API Key"
+                    autocomplete="off"
+                    required>
+            </div>
+
+            <div class="form-group">
+                <label for="api-secret">API Secret</label>
+
+                <input
+                    type="password"
+                    id="api-secret"
+                    placeholder="Enter your API Secret"
+                    autocomplete="off"
+                    required>
+            </div>
+
+            <button type="submit">Save Settings</button>
+            <p id="status" role="status"></p>
+        </form>
+
+        <footer>
+            Your credentials are stored locally.
+        </footer>
+    </main>
+
+    <script src="options.js"></script>
+</body>
+</html>

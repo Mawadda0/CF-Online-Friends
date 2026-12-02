@@ -1,0 +1,68 @@
+#cf-online-friends
+{
+    margin-top: 1em;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#cf-online-friends .cf-friends-content
+{
+    padding-left: 1.2em;
+    padding-right: 10px;
+    padding-bottom: 5px;
+}
+
+#cf-online-friends .cf-friends-list
+{
+    padding-top: 0.35em;
+}
+
+
+#cf-online-friends .cf-friend-row
+{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 3px 0;
+}
+
+#cf-online-friends .cf-online-dot
+{
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: #3dd274;
+    flex-shrink: 0;
+}
+
+#cf-online-friends .cf-friend-handle
+{
+    font-size: 13px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#cf-online-friends .cf-friend-handle:hover
+{
+    text-decoration: underline;
+}
+
+
+#cf-online-friends .cf-friends-message
+{
+    padding: 10px 4px;
+    color: #777777;
+    font-size: 12px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+#cf-online-friends .cf-legendary-first-letter
+{
+    color: #000000;
+}
+
+#cf-online-friends .cf-tourist-first-letter
+{
+    color: #FF0000;
+}
