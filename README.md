@@ -79,9 +79,7 @@ CF Online Friends uses the Codeforces API to retrieve your online friends.
 ### 1. Generate your API credentials
 
 1. Log in to your Codeforces account.
-2. Open the official API settings page:
-
-   https://codeforces.com/settings/api
+2. Open the official API settings page: https://codeforces.com/settings/api
 
 3. Generate an API Key and API Secret if you do not already have them.
 4. Keep both values private.
@@ -109,9 +107,7 @@ You only need to configure these credentials once per browser profile.
 
 ## Usage
 
-1. Open any page on Codeforces:
-
-   https://codeforces.com
+1. Open any page on Codeforces: https://codeforces.com
 
 2. Make sure you are logged in to your Codeforces account.
 3. Look for the **Online Friends** section in the right sidebar, below your account information.
