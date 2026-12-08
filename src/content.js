@@ -100,15 +100,16 @@ async function getUsersInfo(handles)
 
 
 // colors for each friend
-function getRankColor(rating)
+function getRankColor(user)
 {
-    if(rating == null) return null;
-    if(rating < 1200) return "#808080";
-    if(rating < 1400) return "#008000";
-    if(rating < 1600) return "#03A89E";
-    if(rating < 1900) return "#0000FF";
-    if(rating < 2100) return "#AA00AA";
-    if(rating < 2400) return "#FF8C00";
+    if(user.rating == null) return "#A0A0A0";
+
+    if(user.rating < 1200) return "#808080";
+    if(user.rating < 1400) return "#008000";
+    if(user.rating < 1600) return "#03A89E";
+    if(user.rating < 1900) return "#0000FF";
+    if(user.rating < 2100) return "#AA00AA";
+    if(user.rating < 2400) return "#FF8C00";
     return "#FF0000";
 }
 
