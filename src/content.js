@@ -137,12 +137,11 @@ function renderUsers(users)
         handleLink.href = `https://codeforces.com/profile/${encodeURIComponent(user.handle)}`;
 
         const rating = user.rating;
-        const rankColor = getRankColor(rating);
+        const rankColor = getRankColor(user);
         if(rankColor !== null)
         {
             handleLink.style.color = rankColor;
         }
-
         if(rating >= 4000)
         {
             const firstLetter = document.createElement("span");
