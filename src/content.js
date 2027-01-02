@@ -202,28 +202,58 @@ function getErrorMessage(error)
 }
 
 
+const REFRESH_INTERVAL = 5 * 60 * 1000;
+let lastLoadTime = 0;
+let friendsLoaded = false;
+let refreshTimer;
+
+
+// refresh only while the tab is visible, right away if the list is already outdated
+function scheduleRefresh()
+{
+    clearTimeout(refreshTimer);
+    if(document.hidden) return;
+
+    const delay = Math.max(0, lastLoadTime + REFRESH_INTERVAL - Date.now());
+    refreshTimer = setTimeout(loadFriends, delay);
+}
+
+
 // get the actual ui
 async function loadFriends()
 {
+    lastLoadTime = Date.now();
+    scheduleRefresh();
+
     try
     {
-        showFriendsMessage("Loading friends...");
         const handles = await getOnlineFriends();
 
         if(handles.length === 0)
         {
             showFriendsMessage("No friends online right now.");
+            friendsLoaded = true;
             return;
         }
 
         const users = await getUsersInfo(handles);
         renderUsers(users);
+        friendsLoaded = true;
 
     }catch(error)
     {
         console.error("Failed to load friends:", error);
-        showFriendsMessage(getErrorMessage(error));
+        // keep the current list if a refresh fails
+        if(!friendsLoaded)
+        {
+            showFriendsMessage(getErrorMessage(error));
+        }
     }
 }
 
-loadFriends();
+if(accountBox)
+{
+    showFriendsMessage("Loading friends...");
+    document.addEventListener("visibilitychange", scheduleRefresh);
+    loadFriends();
+}
