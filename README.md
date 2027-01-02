@@ -97,7 +97,7 @@ You only need to configure these credentials once per browser profile.
 
 Clicking a username opens that user's Codeforces profile.
 
-The list is loaded when the Codeforces page is opened or refreshed.
+The list is loaded when the Codeforces page is opened, then refreshed every 5 minutes while the tab is visible.
 
 ## Troubleshooting
 
